@@ -5,8 +5,8 @@ import threading
 from telebot import types
 
 # ─────────────────────────────
-BOT_TOKEN = "8383281125:AAH7MIOZkJ9whQnC5DJXTbRz3StPN0I6hec"
-ADMIN_USERNAME = "Cybersec_dxx"
+BOT_TOKEN = "YOUR_BOT_TOKEN"
+ADMIN_USERNAME = "@tg_username"
 # ─────────────────────────────
 
 bot = telebot.TeleBot(BOT_TOKEN)
